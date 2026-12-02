@@ -30,10 +30,9 @@ Projeto da disciplina **Probabilidade Estatística Experimental**. A partir de s
 │   └── gerar_resultados.py        # Geração das figuras e métricas do relatório
 ├── dados/                         # Base tratada e logs em JSON
 ├── figuras/                       # Gráficos gerados para o relatório
-└── relatorio/                     # Relatório técnico e declaração de uso de IA
+└── relatorio/                     # Relatório técnico e declaração de uso de IA.
 
-
-
+```
 ## Como executar
 
 ```bash
