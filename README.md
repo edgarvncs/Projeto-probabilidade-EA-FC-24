@@ -4,7 +4,7 @@
 
 # Classificação de Posição de Jogadores — EA FC 24
 
-Projeto da disciplina **Análise de Dados e Probabilidade**. A partir de seis atributos de jogadores de linha (`pace`, `shooting`, `passing`, `dribbling`, `defending` e `physic`), o sistema estima o grupo de posição (**Defensor**, **Meio-campista** ou **Atacante**) utilizando o **Teorema de Bayes** (implementado manualmente), **Árvore de Decisão** e **KNN**, com visualização interativa em Streamlit.
+Projeto da disciplina **Probabilidade Estatística Experimental**. A partir de seis atributos de jogadores de linha (`pace`, `shooting`, `passing`, `dribbling`, `defending` e `physic`), o sistema estima o grupo de posição (**Defensor**, **Meio-campista** ou **Atacante**) utilizando o **Teorema de Bayes** (implementado manualmente), **Árvore de Decisão** e **KNN**, com visualização interativa em Streamlit.
 
 ## Integrantes
 
